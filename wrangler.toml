@@ -1,0 +1,5 @@
+name = "keynest-site"
+compatibility_date = "2026-04-24"
+
+[assets]
+directory = "./dist"
